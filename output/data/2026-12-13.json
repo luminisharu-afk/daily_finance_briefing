@@ -1,0 +1,209 @@
+{
+  "title": "전일 시장 요약",
+  "generated_at": "2026-12-13T00:21:21+09:00",
+  "as_of_date": "2026-12-13",
+  "target_date": "2026-12-12",
+  "timezone": "Asia/Seoul",
+  "sections": [
+    {
+      "name": "국내",
+      "columns": 2,
+      "items": [
+        {
+          "label": "코스피",
+          "symbol": "KS11",
+          "status": "ok",
+          "value": 5064.32,
+          "previous_value": 5351.09,
+          "change": -286.77000000000044,
+          "change_percent": -5.359095062875049,
+          "direction": "down",
+          "trade_date": "2026-12-11",
+          "previous_trade_date": "2026-12-10",
+          "value_text": "5,064.32",
+          "percent_text": "5.36%",
+          "arrow": "▼",
+          "error": null
+        },
+        {
+          "label": "코스닥",
+          "symbol": "KQ11",
+          "status": "ok",
+          "value": 707.88,
+          "previous_value": 733.78,
+          "change": -25.899999999999977,
+          "change_percent": -3.529668292948837,
+          "direction": "down",
+          "trade_date": "2026-12-11",
+          "previous_trade_date": "2026-12-10",
+          "value_text": "707.88",
+          "percent_text": "3.53%",
+          "arrow": "▼",
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "해외",
+      "columns": 2,
+      "items": [
+        {
+          "label": "다우 산업",
+          "symbol": "DJI",
+          "status": "ok",
+          "value": 48993.87890625,
+          "previous_value": 49148.58984375,
+          "change": -154.7109375,
+          "change_percent": -0.3147820476474441,
+          "direction": "down",
+          "trade_date": "2026-12-11",
+          "previous_trade_date": "2026-12-10",
+          "value_text": "48,993.88",
+          "percent_text": "0.31%",
+          "arrow": "▼",
+          "error": null
+        },
+        {
+          "label": "나스닥 종합",
+          "symbol": "IXIC",
+          "status": "ok",
+          "value": 23587.9609375,
+          "previous_value": 23334.33984375,
+          "change": 253.62109375,
+          "change_percent": 1.0869006599213102,
+          "direction": "up",
+          "trade_date": "2026-12-11",
+          "previous_trade_date": "2026-12-10",
+          "value_text": "23,587.96",
+          "percent_text": "1.09%",
+          "arrow": "▲",
+          "error": null
+        },
+        {
+          "label": "상해 종합",
+          "symbol": "SSEC",
+          "status": "ok",
+          "value": 3629.097900390625,
+          "previous_value": 3652.7080078125,
+          "change": -23.610107421875,
+          "change_percent": -0.6463727013321934,
+          "direction": "down",
+          "trade_date": "2026-12-11",
+          "previous_trade_date": "2026-12-10",
+          "value_text": "3,629.10",
+          "percent_text": "0.65%",
+          "arrow": "▼",
+          "error": null
+        },
+        {
+          "label": "니케이225",
+          "symbol": "N225",
+          "status": "ok",
+          "value": 57564.609375,
+          "previous_value": 59814.0390625,
+          "change": -2249.4296875,
+          "change_percent": -3.760705216963461,
+          "direction": "down",
+          "trade_date": "2026-12-11",
+          "previous_trade_date": "2026-12-10",
+          "value_text": "57,564.61",
+          "percent_text": "3.76%",
+          "arrow": "▼",
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "환율",
+      "columns": 2,
+      "items": [
+        {
+          "label": "원/달러",
+          "symbol": "USD/KRW",
+          "status": "ok",
+          "value": 1323.699951171875,
+          "previous_value": 1325.9100341796875,
+          "change": -2.2100830078125,
+          "change_percent": -0.1666842357958194,
+          "direction": "down",
+          "trade_date": "2026-12-12",
+          "previous_trade_date": "2026-12-11",
+          "value_text": "1,323.70",
+          "percent_text": "0.17%",
+          "arrow": "▼",
+          "error": null
+        },
+        {
+          "label": "중국 위안/달러",
+          "symbol": "USD/CNY",
+          "status": "ok",
+          "value": 6.676199913024902,
+          "previous_value": 6.678100109100342,
+          "change": -0.0019001960754394531,
+          "change_percent": -0.028454141812729476,
+          "direction": "down",
+          "trade_date": "2026-12-12",
+          "previous_trade_date": "2026-12-11",
+          "value_text": "6.676",
+          "percent_text": "0.03%",
+          "arrow": "▼",
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "상품",
+      "columns": 1,
+      "items": [
+        {
+          "label": "금",
+          "symbol": "GC=F",
+          "status": "ok",
+          "value": 3743.699951171875,
+          "previous_value": 3745.800048828125,
+          "change": -2.10009765625,
+          "change_percent": -0.05606539668093113,
+          "direction": "down",
+          "trade_date": "2026-12-11",
+          "previous_trade_date": "2026-12-10",
+          "value_text": "3,743.70",
+          "percent_text": "0.06%",
+          "arrow": "▼",
+          "error": null
+        },
+        {
+          "label": "은",
+          "symbol": "SI=F",
+          "status": "ok",
+          "value": 43.29199981689453,
+          "previous_value": 43.90299987792969,
+          "change": -0.6110000610351562,
+          "change_percent": -1.3917045822244822,
+          "direction": "down",
+          "trade_date": "2026-12-11",
+          "previous_trade_date": "2026-12-10",
+          "value_text": "43.29",
+          "percent_text": "1.39%",
+          "arrow": "▼",
+          "error": null
+        },
+        {
+          "label": "WTI",
+          "symbol": "CL=F",
+          "status": "ok",
+          "value": 77.19999694824219,
+          "previous_value": 81.91000366210938,
+          "change": -4.7100067138671875,
+          "change_percent": -5.750221588679995,
+          "direction": "down",
+          "trade_date": "2026-12-11",
+          "previous_trade_date": "2026-12-10",
+          "value_text": "77.20",
+          "percent_text": "5.75%",
+          "arrow": "▼",
+          "error": null
+        }
+      ]
+    }
+  ]
+}
