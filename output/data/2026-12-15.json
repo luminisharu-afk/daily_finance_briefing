@@ -1,0 +1,209 @@
+{
+  "title": "전일 시장 요약",
+  "generated_at": "2026-12-15T00:15:50+09:00",
+  "as_of_date": "2026-12-15",
+  "target_date": "2026-12-14",
+  "timezone": "Asia/Seoul",
+  "sections": [
+    {
+      "name": "국내",
+      "columns": 2,
+      "items": [
+        {
+          "label": "코스피",
+          "symbol": "KS11",
+          "status": "ok",
+          "value": 5131.24,
+          "previous_value": 5064.32,
+          "change": 66.92000000000007,
+          "change_percent": 1.3214014912169862,
+          "direction": "up",
+          "trade_date": "2026-12-14",
+          "previous_trade_date": "2026-12-11",
+          "value_text": "5,131.24",
+          "percent_text": "1.32%",
+          "arrow": "▲",
+          "error": null
+        },
+        {
+          "label": "코스닥",
+          "symbol": "KQ11",
+          "status": "ok",
+          "value": 734.17,
+          "previous_value": 707.88,
+          "change": 26.289999999999964,
+          "change_percent": 3.7139063118042555,
+          "direction": "up",
+          "trade_date": "2026-12-14",
+          "previous_trade_date": "2026-12-11",
+          "value_text": "734.17",
+          "percent_text": "3.71%",
+          "arrow": "▲",
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "해외",
+      "columns": 2,
+      "items": [
+        {
+          "label": "다우 산업",
+          "symbol": "DJI",
+          "status": "ok",
+          "value": 49062.87890625,
+          "previous_value": 48993.87890625,
+          "change": 69.0,
+          "change_percent": 0.14083391954336133,
+          "direction": "up",
+          "trade_date": "2026-12-14",
+          "previous_trade_date": "2026-12-11",
+          "value_text": "49,062.88",
+          "percent_text": "0.14%",
+          "arrow": "▲",
+          "error": null
+        },
+        {
+          "label": "나스닥 종합",
+          "symbol": "IXIC",
+          "status": "ok",
+          "value": 23796.431640625,
+          "previous_value": 23587.9609375,
+          "change": 208.470703125,
+          "change_percent": 0.8838012903165975,
+          "direction": "up",
+          "trade_date": "2026-12-14",
+          "previous_trade_date": "2026-12-11",
+          "value_text": "23,796.43",
+          "percent_text": "0.88%",
+          "arrow": "▲",
+          "error": null
+        },
+        {
+          "label": "상해 종합",
+          "symbol": "SSEC",
+          "status": "ok",
+          "value": 3632.5849609375,
+          "previous_value": 3629.097900390625,
+          "change": 3.487060546875,
+          "change_percent": 0.096086152608329,
+          "direction": "up",
+          "trade_date": "2026-12-14",
+          "previous_trade_date": "2026-12-11",
+          "value_text": "3,632.58",
+          "percent_text": "0.10%",
+          "arrow": "▲",
+          "error": null
+        },
+        {
+          "label": "니케이225",
+          "symbol": "N225",
+          "status": "ok",
+          "value": 57564.609375,
+          "previous_value": 59814.0390625,
+          "change": -2249.4296875,
+          "change_percent": -3.760705216963461,
+          "direction": "down",
+          "trade_date": "2026-12-11",
+          "previous_trade_date": "2026-12-10",
+          "value_text": "57,564.61",
+          "percent_text": "3.76%",
+          "arrow": "▼",
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "환율",
+      "columns": 2,
+      "items": [
+        {
+          "label": "원/달러",
+          "symbol": "USD/KRW",
+          "status": "ok",
+          "value": 1323.43994140625,
+          "previous_value": 1325.9100341796875,
+          "change": -2.4700927734375,
+          "change_percent": -0.18629414588944523,
+          "direction": "down",
+          "trade_date": "2026-12-14",
+          "previous_trade_date": "2026-12-11",
+          "value_text": "1,323.44",
+          "percent_text": "0.19%",
+          "arrow": "▼",
+          "error": null
+        },
+        {
+          "label": "중국 위안/달러",
+          "symbol": "USD/CNY",
+          "status": "ok",
+          "value": 6.683300018310547,
+          "previous_value": 6.678100109100342,
+          "change": 0.005199909210205078,
+          "change_percent": 0.07786509823533624,
+          "direction": "up",
+          "trade_date": "2026-12-14",
+          "previous_trade_date": "2026-12-11",
+          "value_text": "6.683",
+          "percent_text": "0.08%",
+          "arrow": "▲",
+          "error": null
+        }
+      ]
+    },
+    {
+      "name": "상품",
+      "columns": 1,
+      "items": [
+        {
+          "label": "금",
+          "symbol": "GC=F",
+          "status": "ok",
+          "value": 3703.60009765625,
+          "previous_value": 3743.699951171875,
+          "change": -40.099853515625,
+          "change_percent": -1.0711289376455693,
+          "direction": "down",
+          "trade_date": "2026-12-14",
+          "previous_trade_date": "2026-12-11",
+          "value_text": "3,703.60",
+          "percent_text": "1.07%",
+          "arrow": "▼",
+          "error": null
+        },
+        {
+          "label": "은",
+          "symbol": "SI=F",
+          "status": "ok",
+          "value": 42.6349983215332,
+          "previous_value": 43.29199981689453,
+          "change": -0.6570014953613281,
+          "change_percent": -1.51760486496384,
+          "direction": "down",
+          "trade_date": "2026-12-14",
+          "previous_trade_date": "2026-12-11",
+          "value_text": "42.63",
+          "percent_text": "1.52%",
+          "arrow": "▼",
+          "error": null
+        },
+        {
+          "label": "WTI",
+          "symbol": "CL=F",
+          "status": "ok",
+          "value": 78.1500015258789,
+          "previous_value": 77.19999694824219,
+          "change": 0.9500045776367188,
+          "change_percent": 1.2305759264131033,
+          "direction": "up",
+          "trade_date": "2026-12-14",
+          "previous_trade_date": "2026-12-11",
+          "value_text": "78.15",
+          "percent_text": "1.23%",
+          "arrow": "▲",
+          "error": null
+        }
+      ]
+    }
+  ]
+}
